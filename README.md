@@ -69,9 +69,9 @@ Short diagrams that explain the app. Start with the first one.
 
 ## Honest status
 
-- **Early build.** Android only for now. It has been run on **one real phone**; most of the testing so far is a GPS simulator that replays metros, tunnels, drifting signal and dead zones.
-- **iOS** is built but has not been tested on a real iPhone yet.
-- **Nearby radio and parties** work while the app is open on screen, and only between phones running Aegis. Two-phone field tests are still to do.
+- **Early build.** Android only for now. most of the testing so far is replays metros, tunnels, drifting signal and dead zones.
+- **iOS** is built but has not been tested.
+- **Nearby radio and parties** work while the app is open on screen, and only between phones running Aegis.
 - Map and routing data for a region are downloaded once and then kept on the phone. Downloading needs a connection.
 - Not a replacement for professional rescue services or proper navigation gear. Use it as an extra, not as your only plan.
 
