@@ -2,7 +2,7 @@
 
 Aegis has **no accounts, no sign-in and no ads**, and includes no analytics or tracking libraries. Your medical card, tracks, waypoints and settings are stored **on your phone only**.
 
-## Android permissions
+## Permissions
 
 | Permission | Why |
 |---|---|
@@ -29,4 +29,4 @@ Aegis has **no accounts, no sign-in and no ads**, and includes no analytics or t
 
 ## Honest limits
 
-This is an early build, tested on one phone. If something looks wrong, please [open an issue](../../issues).
+This is an early build, tested. If something looks wrong, please [open an issue](../../issues).
