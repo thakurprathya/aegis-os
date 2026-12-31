@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.07"/></pattern>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<linearGradient id="edge-f87171" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171" stop-opacity="0.85"/><stop offset="0.55" stop-color="#f87171" stop-opacity="0.25"/><stop offset="1" stop-color="#f87171" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-22d3ee" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-34d399" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.85"/><stop offset="0.55" stop-color="#34d399" stop-opacity="0.25"/><stop offset="1" stop-color="#34d399" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-a78bfa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.85"/><stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/></linearGradient>
+</defs>
+<rect width="1600" height="1000" fill="#04060a"/>
+<rect width="1600" height="1000" fill="url(#dots)"/>
+<ellipse cx="180" cy="40" rx="620" ry="300" fill="#f87171" opacity="0.10" filter="url(#haze)"/>
+<ellipse cx="1480" cy="960" rx="560" ry="260" fill="#a78bfa" opacity="0.08" filter="url(#haze)"/>
+<rect x="60" y="54" width="6" height="86" rx="3" fill="#f87171" filter="url(#glow)"/>
+<text x="86" y="70" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="700" text-anchor="start" letter-spacing="3" opacity="1">AEGIS OS  ·  EMERGENCY HUB</text>
+<text x="86" y="118" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Aegis prepares. You decide.</text>
+<text x="86" y="150" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Four tabs for when something has gone wrong. Nothing is sent, called or alerted until you tap.</text>
+<line x1="60" y1="948" x2="1540" y2="948" stroke="#243044" stroke-width="1"/>
+<text x="60" y="976" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="start" letter-spacing="1" opacity="1">AEGIS OS  ·  offline-first survival hub</text>
+<text x="1540" y="976" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="end" letter-spacing="1" opacity="1">06 / 11</text>
+<rect x="60" y="190" width="355" height="255" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="61" y="191" width="353" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="104" cy="230" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="230" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 209) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></g>
+<text x="138" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SOS</text>
+<circle cx="88" cy="267" r="3" fill="#f87171"/>
+<text x="102" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A plain-words message: position, map</text>
+<text x="102" y="292.3" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">link, medical facts, what to do</text>
+<circle cx="88" cy="311.6" r="3" fill="#f87171"/>
+<text x="102" y="316.6" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A shorter text for your contact</text>
+<circle cx="88" cy="335.90000000000003" r="3" fill="#f87171"/>
+<text x="102" y="340.90000000000003" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">One button to call 112</text>
+<circle cx="88" cy="360.20000000000005" r="3" fill="#f87171"/>
+<text x="102" y="365.20000000000005" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Flash, vibrate and beep S-O-S</text>
+<rect x="435" y="190" width="355" height="255" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="436" y="191" width="353" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="479" cy="230" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="479" cy="230" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(458 209) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></g>
+<text x="513" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">MY CARD</text>
+<circle cx="463" cy="267" r="3" fill="#22d3ee"/>
+<text x="477" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Name, blood group, allergies,</text>
+<text x="477" y="292.3" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">medicines, conditions</text>
+<circle cx="463" cy="311.6" r="3" fill="#22d3ee"/>
+<text x="477" y="316.6" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Emergency contact, permit ID, notes</text>
+<circle cx="463" cy="335.90000000000003" r="3" fill="#22d3ee"/>
+<text x="477" y="340.90000000000003" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A photo, shrunk to fit</text>
+<circle cx="463" cy="360.20000000000005" r="3" fill="#22d3ee"/>
+<text x="477" y="365.20000000000005" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Stays on this phone</text>
+<rect x="810" y="190" width="355" height="255" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="811" y="191" width="353" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="854" cy="230" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="854" cy="230" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(833 209) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></g>
+<text x="888" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SAFETY</text>
+<circle cx="838" cy="267" r="3" fill="#34d399"/>
+<text x="852" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Turnaround alarm: a loud notification</text>
+<text x="852" y="292.3" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">and a beeping alert</text>
+<circle cx="838" cy="311.6" r="3" fill="#34d399"/>
+<text x="852" y="316.6" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A trip plan to share with someone who</text>
+<text x="852" y="336.90000000000003" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">will notice if you are late</text>
+<circle cx="838" cy="356.20000000000005" r="3" fill="#34d399"/>
+<text x="852" y="361.20000000000005" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">20 field guides that work offline</text>
+<rect x="1185" y="190" width="355" height="255" rx="18" fill="url(#glass)" stroke="url(#edge-a78bfa)" stroke-width="1.5"/>
+<rect x="1186" y="191" width="353" height="3" rx="1.5" fill="#a78bfa" opacity="0.8"/>
+<circle cx="1229" cy="230" r="20" fill="#a78bfa" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1229" cy="230" r="20" fill="#a78bfa" opacity="0.10" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1208 209) scale(1.75)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="1.4"/><path d="M8.6 8.6a5 5 0 0 0 0 6.8M15.4 8.6a5 5 0 0 1 0 6.8M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></g>
+<text x="1263" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">NEARBY</text>
+<circle cx="1213" cy="267" r="3" fill="#a78bfa"/>
+<text x="1227" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Bluetooth radio to other Aegis phones</text>
+<text x="1227" y="292.3" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">in range</text>
+<circle cx="1213" cy="311.6" r="3" fill="#a78bfa"/>
+<text x="1227" y="316.6" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">SOS beacon, parties, group SOS</text>
+<circle cx="1213" cy="335.90000000000003" r="3" fill="#a78bfa"/>
+<text x="1227" y="340.90000000000003" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">QR hand-off for someone beside you</text>
+<text x="60" y="490" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">WHERE EACH ONE GOES</text>
+<line x1="304" y1="485" x2="1540" y2="485" stroke="#243044"/>
+<rect x="60" y="506" width="355" height="130" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="61" y="507" width="353" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<text x="84" y="544" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SHARE SHEET</text>
+<rect x="279.4" y="528" width="115" height="26" rx="13" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.6"/>
+<text x="336.9" y="545.5" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">SOS · SAFETY</text>
+<text x="84" y="578" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Any messaging app you choose. You press</text>
+<text x="84" y="599.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">send.</text>
+<rect x="435" y="506" width="355" height="130" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="436" y="507" width="353" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<text x="459" y="544" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SMS TO YOUR CONTACT</text>
+<rect x="724.6" y="528" width="45.25" height="26" rx="13" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.6"/>
+<text x="747.225" y="545.5" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">SOS</text>
+<text x="459" y="578" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Opens the messaging app addressed to</text>
+<text x="459" y="599.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">them. You press send.</text>
+<rect x="810" y="506" width="355" height="130" rx="18" fill="url(#glass)" stroke="url(#edge-a78bfa)" stroke-width="1.5"/>
+<rect x="811" y="507" width="353" height="3" rx="1.5" fill="#a78bfa" opacity="0.8"/>
+<text x="834" y="544" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">QR CODE</text>
+<rect x="1076.2" y="528" width="68.5" height="26" rx="13" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.6"/>
+<text x="1110.45" y="545.5" fill="#a78bfa" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">NEARBY</text>
+<text x="834" y="578" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A signed position or SOS for the person</text>
+<text x="834" y="599.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">beside you to scan.</text>
+<rect x="1185" y="506" width="355" height="130" rx="18" fill="url(#glass)" stroke="url(#edge-a78bfa)" stroke-width="1.5"/>
+<rect x="1186" y="507" width="353" height="3" rx="1.5" fill="#a78bfa" opacity="0.8"/>
+<text x="1209" y="544" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">RADIO</text>
+<rect x="1451.2" y="528" width="68.5" height="26" rx="13" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.6"/>
+<text x="1485.45" y="545.5" fill="#a78bfa" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">NEARBY</text>
+<text x="1209" y="578" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Signed packets to Aegis phones in</text>
+<text x="1209" y="599.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Bluetooth range.</text>
+<text x="60" y="680" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">HOW THE PIECES SUPPORT EACH OTHER</text>
+<line x1="472" y1="675" x2="1540" y2="675" stroke="#243044"/>
+<rect x="60" y="696" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="697" width="478" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="104" cy="736" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="736" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 715) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></g>
+<text x="138" y="734" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">THE CARD FEEDS EVERYTHING</text>
+<text x="84" y="778" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The SOS text, the SOS QR, the radio SOS and the trip</text>
+<text x="84" y="799.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">plan all use the same card. Empty fields are left out.</text>
+<rect x="560" y="696" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="561" y="697" width="478" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="604" cy="736" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="604" cy="736" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(583 715) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+<text x="638" y="734" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">THE ALARM IS FOR YOU</text>
+<text x="584" y="778" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">It makes sure you turn back in time. The trip plan puts</text>
+<text x="584" y="799.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">a real person in the loop.</text>
+<rect x="1060" y="696" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="1061" y="697" width="478" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="1104" cy="736" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1104" cy="736" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1083 715) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="1138" y="734" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">DISTRESS FROM OTHERS</text>
+<text x="1084" y="778" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">An incoming SOS shows distance and a finder arrow. Old</text>
+<text x="1084" y="799.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">ones are dimmed and labelled AGED. Dismissing needs a</text>
+<text x="1084" y="820.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">confirmation.</text>
+<rect x="60" y="872" width="1480" height="62" rx="16" fill="#f87171" fill-opacity="0.09" stroke="#f87171" stroke-opacity="0.45"/>
+<rect x="60" y="872" width="6" height="62" rx="3" fill="#f87171" filter="url(#glow)"/>
+<text x="88" y="908" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="2" opacity="1">KEY IDEA</text>
+<text x="200" y="901" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Aegis never sends a message, places a call or alerts anyone by itself. It prepares everything so one tap finishes the job.</text>
+</svg>

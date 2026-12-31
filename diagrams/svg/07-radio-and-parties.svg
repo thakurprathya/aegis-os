@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1190" viewBox="0 0 1600 1190">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.07"/></pattern>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<linearGradient id="edge-22d3ee" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-a78bfa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.85"/><stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-34d399" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.85"/><stop offset="0.55" stop-color="#34d399" stop-opacity="0.25"/><stop offset="1" stop-color="#34d399" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fbbf24" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fbbf24" stop-opacity="0.25"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0.5"/></linearGradient><marker id="ah-a3b3c9" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3b3c9"/></marker><marker id="ah-34d399" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker><marker id="ah-a78bfa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a78bfa"/></marker>
+</defs>
+<rect width="1600" height="1190" fill="#04060a"/>
+<rect width="1600" height="1190" fill="url(#dots)"/>
+<ellipse cx="180" cy="40" rx="620" ry="300" fill="#a78bfa" opacity="0.10" filter="url(#haze)"/>
+<ellipse cx="1480" cy="1150" rx="560" ry="260" fill="#a78bfa" opacity="0.08" filter="url(#haze)"/>
+<rect x="60" y="54" width="6" height="86" rx="3" fill="#a78bfa" filter="url(#glow)"/>
+<text x="86" y="70" fill="#a78bfa" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="700" text-anchor="start" letter-spacing="3" opacity="1">AEGIS OS  ·  NEARBY RADIO</text>
+<text x="86" y="118" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Phones talking to phones</text>
+<text x="86" y="150" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Aegis phones with the app open exchange signed packets over Bluetooth. No internet, no server.</text>
+<line x1="60" y1="1138" x2="1540" y2="1138" stroke="#243044" stroke-width="1"/>
+<text x="60" y="1166" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="start" letter-spacing="1" opacity="1">AEGIS OS  ·  offline-first survival hub</text>
+<text x="1540" y="1166" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="end" letter-spacing="1" opacity="1">07 / 11</text>
+<text x="60" y="188" fill="#22d3ee" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">SENDER</text>
+<line x1="148" y1="183" x2="1540" y2="183" stroke="#243044"/>
+<rect x="60" y="206" width="320" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="207" width="318" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="96" cy="244" r="16" fill="#22d3ee"/>
+<text x="96" y="249.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">1</text>
+<text x="126" y="244" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">CREATE</text>
+<text x="84" y="288" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">An SOS, position, all-clear or</text>
+<text x="84" y="309.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">party command, with your position</text>
+<text x="84" y="330.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">and device id.</text>
+<rect x="416" y="206" width="320" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="417" y="207" width="318" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="452" cy="244" r="16" fill="#22d3ee"/>
+<text x="452" y="249.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">2</text>
+<text x="482" y="244" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SIGN</text>
+<text x="440" y="288" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">An Ed25519 signature from the</text>
+<text x="440" y="309.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">phone's own key proves a packet was</text>
+<text x="440" y="330.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">not altered.</text>
+<rect x="772" y="206" width="330" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="773" y="207" width="328" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="808" cy="244" r="16" fill="#22d3ee"/>
+<text x="808" y="249.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">3</text>
+<text x="838" y="244" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">QUEUE</text>
+<text x="796" y="288" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A newer packet from a device</text>
+<text x="796" y="309.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">replaces its older one. Up to 500</text>
+<text x="796" y="330.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">packets, SOS kept 6 h, positions 1</text>
+<text x="796" y="351.075" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">h.</text>
+<rect x="1138" y="206" width="402" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-a78bfa)" stroke-width="1.5"/>
+<rect x="1139" y="207" width="400" height="3" rx="1.5" fill="#a78bfa" opacity="0.8"/>
+<circle cx="1174" cy="244" r="16" fill="#a78bfa"/>
+<text x="1174" y="249.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">4</text>
+<text x="1204" y="244" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">BROADCAST</text>
+<rect x="1404.4" y="228" width="115" height="26" rx="13" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.6"/>
+<text x="1461.9" y="245.5" fill="#a78bfa" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">BLUETOOTH LE</text>
+<text x="1162" y="288" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Advertise and scan at once, only while Aegis</text>
+<text x="1162" y="309.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">is on screen. About 50 to 100 m, up to 2 relay</text>
+<text x="1162" y="330.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">hops, no loops.</text>
+<path d="M380 301 L409 301" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<path d="M736 301 L765 301" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<path d="M1102 301 L1131 301" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<text x="60" y="436" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">RECEIVER</text>
+<line x1="172" y1="431" x2="1540" y2="431" stroke="#243044"/>
+<rect x="60" y="454" width="320" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="61" y="455" width="318" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="96" cy="492" r="16" fill="#34d399"/>
+<text x="96" y="497.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">5</text>
+<text x="126" y="492" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">CHECK</text>
+<text x="84" y="536" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Signature, size and coordinates are</text>
+<text x="84" y="557.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">verified. Duplicates and your own</text>
+<text x="84" y="578.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">packets are dropped.</text>
+<rect x="416" y="454" width="320" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="417" y="455" width="318" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="452" cy="492" r="16" fill="#34d399"/>
+<text x="452" y="497.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">6</text>
+<text x="482" y="492" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SHOW</text>
+<text x="440" y="536" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A distress banner, a red map</text>
+<text x="440" y="557.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">marker, the distance and a finder</text>
+<text x="440" y="578.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">arrow. Labelled AGED after 30</text>
+<text x="440" y="599.075" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">minutes.</text>
+<rect x="772" y="454" width="330" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="773" y="455" width="328" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="808" cy="492" r="16" fill="#34d399"/>
+<text x="808" y="497.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">7</text>
+<text x="838" y="492" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">RELAY</text>
+<text x="796" y="536" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A valid packet is passed on once,</text>
+<text x="796" y="557.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">with its hop count lowered each</text>
+<text x="796" y="578.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">time.</text>
+<rect x="1138" y="454" width="402" height="190" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="1139" y="455" width="400" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="1182" cy="494" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1182" cy="494" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1161 473) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></g>
+<text x="1216" y="492" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">WHAT YOU CAN DO</text>
+<circle cx="1166" cy="531" r="3" fill="#22d3ee"/>
+<text x="1180" y="536" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Open it in the tactical card</text>
+<circle cx="1166" cy="556.025" r="3" fill="#22d3ee"/>
+<text x="1180" y="561.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Navigate to it</text>
+<circle cx="1166" cy="581.05" r="3" fill="#22d3ee"/>
+<text x="1180" y="586.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Dismiss it, after a confirmation</text>
+<path d="M380 549 L409 549" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-34d399)"/>
+<path d="M736 549 L765 549" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-34d399)"/>
+<path d="M1339 396 L1339 410 Q1339 424 1325 424 L234 424 Q220 424 220 438 L220 452" fill="none" stroke="#a78bfa" stroke-width="5.5" opacity="0.22" filter="url(#glow)"/>
+<path d="M1339 396 L1339 410 Q1339 424 1325 424 L234 424 Q220 424 220 438 L220 452" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a78bfa)"/>
+<rect x="724.9" y="399" width="109.19999999999999" height="22" rx="11" fill="#04060a" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="779.5" y="415" fill="#a78bfa" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">over the air</text>
+<text x="60" y="684" fill="#fbbf24" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">PARTIES: A PRIVATE GROUP YOU TRUST</text>
+<line x1="484" y1="679" x2="1540" y2="679" stroke="#243044"/>
+<rect x="60" y="702" width="480" height="170" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="61" y="703" width="478" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="104" cy="742" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="742" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 721) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2v2h-2zM18 14h2v2M14 18h2v2M18 18v2h2"/></g>
+<text x="138" y="740" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">JOINING</text>
+<text x="84" y="784" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">One member shows an invite QR holding a shared secret.</text>
+<text x="84" y="805.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Others scan it and confirm. No server. Leaving affects</text>
+<text x="84" y="826.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">only your own phone.</text>
+<rect x="560" y="702" width="480" height="170" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="561" y="703" width="478" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="604" cy="742" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="604" cy="742" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(583 721) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.2A5 5 0 0 1 21 19"/></g>
+<text x="638" y="740" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">POSITIONS</text>
+<text x="584" y="784" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Auto-share every 30 s (90 s in battery saver). The panel</text>
+<text x="584" y="805.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">shows how many members are known and how many are in</text>
+<text x="584" y="826.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">range now.</text>
+<rect x="1060" y="702" width="480" height="170" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="1061" y="703" width="478" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="1104" cy="742" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1104" cy="742" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1083 721) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></g>
+<text x="1138" y="740" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">COMMANDS</text>
+<text x="1084" y="784" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Rally point, route, aid spot, track or group SOS, sealed</text>
+<text x="1084" y="805.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">with AES-GCM. Outsiders and relays see only ciphertext.</text>
+<rect x="60" y="892" width="1480" height="110" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="893" width="1478" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="104" cy="932" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="932" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 911) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4z"/><path d="M14 14h2v2h-2zM18 14h2v2M14 18h2v2M18 18v2h2"/></g>
+<text x="138" y="930" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">NO RADIO NEEDED: QR HAND-OFF</text>
+<text x="84" y="974" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The same signed packet can be shown as a QR code for someone standing beside you. They scan it with the camera or from a photo in the gallery.</text>
+<rect x="60" y="1030" width="1480" height="62" rx="16" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.45"/>
+<rect x="60" y="1030" width="6" height="62" rx="3" fill="#a78bfa" filter="url(#glow)"/>
+<text x="88" y="1066" fill="#a78bfa" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="2" opacity="1">KEY IDEA</text>
+<text x="200" y="1059" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Honest limits: both phones need Aegis open on screen, it reaches only other Aegis phones, and position beacons are readable by design.</text>
+</svg>

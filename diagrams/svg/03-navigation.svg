@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1300" viewBox="0 0 1600 1300">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.07"/></pattern>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<linearGradient id="edge-22d3ee" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-34d399" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.85"/><stop offset="0.55" stop-color="#34d399" stop-opacity="0.25"/><stop offset="1" stop-color="#34d399" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fbbf24" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fbbf24" stop-opacity="0.25"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-f87171" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171" stop-opacity="0.85"/><stop offset="0.55" stop-color="#f87171" stop-opacity="0.25"/><stop offset="1" stop-color="#f87171" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fb923c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fb923c" stop-opacity="0.25"/><stop offset="1" stop-color="#fb923c" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-a78bfa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.85"/><stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/></linearGradient><marker id="ah-64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker><marker id="ah-fbbf24" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="ah-f87171" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker><marker id="ah-34d399" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker><marker id="ah-22d3ee" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="ah-fb923c" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fb923c"/></marker>
+</defs>
+<rect width="1600" height="1300" fill="#04060a"/>
+<rect width="1600" height="1300" fill="url(#dots)"/>
+<ellipse cx="180" cy="40" rx="620" ry="300" fill="#34d399" opacity="0.10" filter="url(#haze)"/>
+<ellipse cx="1480" cy="1260" rx="560" ry="260" fill="#a78bfa" opacity="0.08" filter="url(#haze)"/>
+<rect x="60" y="54" width="6" height="86" rx="3" fill="#34d399" filter="url(#glow)"/>
+<text x="86" y="70" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="700" text-anchor="start" letter-spacing="3" opacity="1">AEGIS OS  ·  NAVIGATION</text>
+<text x="86" y="118" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">Guidance that never just stops</text>
+<text x="86" y="150" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Road, trail and hybrid routes, with a straight-line fallback and strict rules about when to trust a fix.</text>
+<line x1="60" y1="1248" x2="1540" y2="1248" stroke="#243044" stroke-width="1"/>
+<text x="60" y="1276" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="start" letter-spacing="1" opacity="1">AEGIS OS  ·  offline-first survival hub</text>
+<text x="1540" y="1276" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="end" letter-spacing="1" opacity="1">03 / 11</text>
+<rect x="60" y="190" width="320" height="308" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="191" width="318" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="104" cy="230" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="230" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 209) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></g>
+<text x="138" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">WHERE TO</text>
+<circle cx="88" cy="267" r="3" fill="#22d3ee"/>
+<text x="102" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Tap on the map</text>
+<circle cx="88" cy="292.75" r="3" fill="#22d3ee"/>
+<text x="102" y="297.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A saved track</text>
+<circle cx="88" cy="318.5" r="3" fill="#22d3ee"/>
+<text x="102" y="323.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">An aid spot or party command</text>
+<circle cx="88" cy="344.25" r="3" fill="#22d3ee"/>
+<text x="102" y="349.25" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Mode: Safe (no motorways) or</text>
+<text x="102" y="371" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Emergency</text>
+<rect x="440" y="190" width="330" height="96" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="441" y="191" width="328" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<text x="464" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">ROAD</text>
+<text x="464" y="262" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A route over the road network.</text>
+<rect x="440" y="296" width="330" height="96" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="441" y="297" width="328" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<text x="464" y="334" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">TRAIL</text>
+<rect x="634.4" y="318" width="115" height="26" rx="13" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="691.9" y="335.5" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">NO ROAD DATA</text>
+<text x="464" y="368" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Follow a saved track, forward or</text>
+<text x="464" y="388.3" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">reverse.</text>
+<rect x="440" y="402" width="330" height="96" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="441" y="403" width="328" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<text x="464" y="440" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">HYBRID</text>
+<text x="464" y="474" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Road to the trail start, then the</text>
+<text x="464" y="494.3" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">trail.</text>
+<path d="M380 238 L433 238" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-64748b)"/>
+<path d="M380 344 L433 344" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-64748b)"/>
+<path d="M380 450 L433 450" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-64748b)"/>
+<text x="830" y="184" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="800" text-anchor="start" letter-spacing="2" opacity="1">WHERE A ROAD ROUTE COMES FROM, IN ORDER</text>
+<rect x="830" y="196" width="710" height="96" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="831" y="197" width="708" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="866" cy="234" r="16" fill="#fbbf24"/>
+<text x="866" y="239.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">1</text>
+<text x="896" y="234" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">OFFLINE GRAPH + BACKBONE</text>
+<rect x="1427.8" y="218" width="91.75" height="26" rx="13" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.6"/>
+<text x="1473.675" y="235.5" fill="#fbbf24" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">GO → WASM</text>
+<text x="854" y="278" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Downloaded graph tiles, weighted A* in a Web Worker.</text>
+<rect x="830" y="302" width="710" height="96" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="831" y="303" width="708" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="866" cy="340" r="16" fill="#fbbf24"/>
+<text x="866" y="345.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">2</text>
+<text x="896" y="340" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">ONLINE ROUTER (OSRM)</text>
+<text x="854" y="384" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Only when the phone is online and strict-offline is off.</text>
+<rect x="830" y="408" width="710" height="96" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="831" y="409" width="708" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="866" cy="446" r="16" fill="#f87171"/>
+<text x="866" y="451.76" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17.6" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">3</text>
+<text x="896" y="446" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">NO ROAD DATA: DIRECT GUIDANCE</text>
+<text x="854" y="490" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A straight line to the target at any distance, never a dead-end screen.</text>
+<path d="M1185 292 L1185 300" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-fbbf24)"/>
+<rect x="1134.2" y="305" width="101.6" height="22" rx="11" fill="#04060a" stroke="#fbbf24" stroke-opacity="0.5"/>
+<text x="1185" y="321" fill="#fbbf24" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">no coverage</text>
+<path d="M1185 398 L1185 406" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-f87171)"/>
+<rect x="1134.2" y="411" width="101.6" height="22" rx="11" fill="#04060a" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="1185" y="427" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">unavailable</text>
+<path d="M770 238 L823.03473966853 243.303473966853" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-64748b)"/>
+<path d="M770 450 L786 450 Q800 450 800 436 L800 275.5 Q800 264 811.5 264 L823 264" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-64748b)"/>
+<text x="60" y="545" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">NAVIGATION STATES</text>
+<line x1="280" y1="540" x2="1540" y2="540" stroke="#243044"/>
+<rect x="100" y="585" width="59.2" height="26" rx="13" fill="#64748b" fill-opacity="0.14" stroke="#64748b" stroke-opacity="0.6"/>
+<text x="129.6" y="602.5" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">IDLE</text>
+<rect x="300" y="585" width="124.3" height="26" rx="13" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.6"/>
+<text x="362.15" y="602.5" fill="#fbbf24" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">CALCULATING</text>
+<rect x="600" y="585" width="77.8" height="26" rx="13" fill="#34d399" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="638.9" y="602.5" fill="#04060a" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">ACTIVE</text>
+<rect x="880" y="585" width="87.1" height="26" rx="13" fill="#22d3ee" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.6"/>
+<text x="923.55" y="602.5" fill="#04060a" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">ARRIVED</text>
+<rect x="1160" y="585" width="77.8" height="26" rx="13" fill="#f87171" fill-opacity="0.14" stroke="#f87171" stroke-opacity="0.6"/>
+<text x="1198.9" y="602.5" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">FAILED</text>
+<rect x="300" y="690" width="77.8" height="26" rx="13" fill="#f87171" fill-opacity="0.9" stroke="#f87171" stroke-opacity="0.6"/>
+<text x="338.9" y="707.5" fill="#04060a" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">DIRECT</text>
+<rect x="600" y="690" width="105.7" height="26" rx="13" fill="#fb923c" fill-opacity="0.9" stroke="#fb923c" stroke-opacity="0.6"/>
+<text x="652.85" y="707.5" fill="#04060a" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">OFF ROUTE</text>
+<path d="M159.2 598 L293 598" fill="none" stroke="#64748b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-64748b)"/>
+<path d="M424.3 598 L593 598" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-34d399)"/>
+<rect x="461.34999999999997" y="572" width="101.6" height="22" rx="11" fill="#04060a" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="512.15" y="588" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">route found</text>
+<path d="M677.8 598 L873 598" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-22d3ee)"/>
+<rect x="743.3" y="606" width="71.19999999999999" height="22" rx="11" fill="#04060a" stroke="#22d3ee" stroke-opacity="0.5"/>
+<text x="778.9" y="622" fill="#22d3ee" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">in zone</text>
+<path d="M382.15 585 L382.15 564 Q382.15 548 398.15 548 L1183.9 548 Q1198.9 548 1198.9 563 L1198.9 578" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-f87171)"/>
+<rect x="751.1250000000001" y="559" width="78.8" height="22" rx="11" fill="#04060a" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="790.5250000000001" y="575" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">no route</text>
+<path d="M624.9 611 L637.632756002097 683.106646893596" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-fb923c)"/>
+<rect x="584.875" y="658.5" width="94" height="22" rx="11" fill="#04060a" stroke="#fb923c" stroke-opacity="0.5"/>
+<text x="631.875" y="674.5" fill="#fb923c" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">left route</text>
+<path d="M666.85 690 L654.117243997903 617.893353106404" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-34d399)"/>
+<rect x="616.675" y="624.5" width="86.39999999999999" height="22" rx="11" fill="#04060a" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="659.875" y="640.5" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">new route</text>
+<path d="M362.15 611 L340.87631475435836 683.2847799744383" fill="none" stroke="#f87171" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-f87171)"/>
+<rect x="295.92499999999995" y="658.5" width="109.19999999999999" height="22" rx="11" fill="#04060a" stroke="#f87171" stroke-opacity="0.5"/>
+<text x="350.525" y="674.5" fill="#f87171" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">no road data</text>
+<path d="M377.8 703 L593 703" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#ah-34d399)"/>
+<rect x="441.9" y="677" width="94" height="22" rx="11" fill="#04060a" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="488.9" y="693" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0" opacity="1">road found</text>
+<text x="880" y="700" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Leaving the route twice in a row falls back to DIRECT.</text>
+<text x="880" y="724" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A road is re-checked when you move, when the signal</text>
+<text x="880" y="748" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">returns, and at once when you come to a stop.</text>
+<text x="60" y="800" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">THE RULES BEHIND THE SCREEN</text>
+<line x1="400" y1="795" x2="1540" y2="795" stroke="#243044"/>
+<rect x="60" y="818" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-fb923c)" stroke-width="1.5"/>
+<rect x="61" y="819" width="478" height="3" rx="1.5" fill="#fb923c" opacity="0.8"/>
+<circle cx="104" cy="858" r="20" fill="#fb923c" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="858" r="20" fill="#fb923c" opacity="0.10" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 837) scale(1.75)" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.5-7 10-3.8-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></g>
+<text x="138" y="856" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">OFF-ROUTE NEEDS PROOF</text>
+<text x="84" y="900" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">3 fixes in a row over 50 m away, or 2 across 5 s. Back</text>
+<text x="84" y="921.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">within 25 m resumes with no new request.</text>
+<rect x="560" y="818" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="561" y="819" width="478" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="604" cy="858" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="604" cy="858" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(583 837) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g>
+<text x="638" y="856" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">REQUESTS ARE RATIONED</text>
+<text x="584" y="900" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Failed routes retry after 5 s, then longer, up to 60 s.</text>
+<text x="584" y="921.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Direct guidance re-checks about once a minute.</text>
+<rect x="1060" y="818" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="1061" y="819" width="478" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="1104" cy="858" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1104" cy="858" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1083 837) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 17c5-.5 2-9 8-10.4"/></g>
+<text x="1138" y="856" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SHORTER ROUTE OFFER</text>
+<text x="1084" y="900" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">After 3 min and 400 m, a route saving 150 m and 8% is</text>
+<text x="1084" y="921.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">offered as SWITCH or KEEP. Never automatic.</text>
+<rect x="60" y="988" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="61" y="989" width="478" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="104" cy="1028" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="1028" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 1007) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></g>
+<text x="138" y="1026" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">ARRIVAL</text>
+<text x="84" y="1070" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Within 20 m on a road route. On a straight line, faster</text>
+<text x="84" y="1091.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">than 8 m/s means passing through, like a metro.</text>
+<rect x="560" y="988" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-a78bfa)" stroke-width="1.5"/>
+<rect x="561" y="989" width="478" height="3" rx="1.5" fill="#a78bfa" opacity="0.8"/>
+<circle cx="604" cy="1028" r="20" fill="#a78bfa" opacity="0.14" filter="url(#glow)"/>
+<circle cx="604" cy="1028" r="20" fill="#a78bfa" opacity="0.10" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(583 1007) scale(1.75)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="638" y="1026" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">BLURRY FIXES</text>
+<text x="584" y="1070" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Fixes worse than 30 m never decide off-route or arrival.</text>
+<text x="584" y="1091.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The distance still follows the position.</text>
+<rect x="1060" y="988" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="1061" y="989" width="478" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="1104" cy="1028" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1104" cy="1028" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1083 1007) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></g>
+<text x="1138" y="1026" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">WRONG WAY</text>
+<text x="1084" y="1070" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Moving against the route for 4 fixes in a row shows an</text>
+<text x="1084" y="1091.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">amber strip. The route is not recalculated.</text>
+<rect x="60" y="1158" width="1480" height="62" rx="16" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.45"/>
+<rect x="60" y="1158" width="6" height="62" rx="3" fill="#34d399" filter="url(#glow)"/>
+<text x="88" y="1194" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="2" opacity="1">KEY IDEA</text>
+<text x="200" y="1187" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">All of this runs against a navigation simulator with a virtual clock: metro, tunnels, loops, no-data areas and fast cars.</text>
+</svg>

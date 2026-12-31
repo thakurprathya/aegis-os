@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.07"/></pattern>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<linearGradient id="edge-22d3ee" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fbbf24" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fbbf24" stop-opacity="0.25"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-34d399" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.85"/><stop offset="0.55" stop-color="#34d399" stop-opacity="0.25"/><stop offset="1" stop-color="#34d399" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-a78bfa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.85"/><stop offset="0.55" stop-color="#a78bfa" stop-opacity="0.25"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-f87171" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171" stop-opacity="0.85"/><stop offset="0.55" stop-color="#f87171" stop-opacity="0.25"/><stop offset="1" stop-color="#f87171" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fb923c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fb923c" stop-opacity="0.25"/><stop offset="1" stop-color="#fb923c" stop-opacity="0.5"/></linearGradient><marker id="ah-a3b3c9" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3b3c9"/></marker><marker id="ah-34d399" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34d399"/></marker><marker id="ah-22d3ee" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker><marker id="ah-fbbf24" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fbbf24"/></marker><marker id="ah-f87171" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f87171"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#04060a"/>
+<rect width="1600" height="1000" fill="url(#dots)"/>
+<ellipse cx="180" cy="40" rx="620" ry="300" fill="#34d399" opacity="0.10" filter="url(#haze)"/>
+<ellipse cx="1480" cy="960" rx="560" ry="260" fill="#a78bfa" opacity="0.08" filter="url(#haze)"/>
+<rect x="60" y="54" width="6" height="86" rx="3" fill="#34d399" filter="url(#glow)"/>
+<text x="86" y="70" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="700" text-anchor="start" letter-spacing="3" opacity="1">AEGIS OS  ·  POSITION PIPELINE</text>
+<text x="86" y="118" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">One position, drawn everywhere</text>
+<text x="86" y="150" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Every GPS fix is cleaned and blended once, so the dot, the route line and the track never disagree.</text>
+<line x1="60" y1="948" x2="1540" y2="948" stroke="#243044" stroke-width="1"/>
+<text x="60" y="976" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="start" letter-spacing="1" opacity="1">AEGIS OS  ·  offline-first survival hub</text>
+<text x="1540" y="976" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="end" letter-spacing="1" opacity="1">02 / 11</text>
+<rect x="60" y="190" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="191" width="338" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="104" cy="230" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="230" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 209) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g>
+<text x="138" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">GPS FIX</text>
+<text x="84" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Position, accuracy and time from the</text>
+<text x="84" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">phone: a native service, or the</text>
+<text x="84" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">browser.</text>
+<rect x="440" y="190" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="441" y="191" width="338" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="484" cy="230" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="484" cy="230" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(463 209) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></g>
+<text x="518" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SANITY GATES</text>
+<text x="464" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Stale, out-of-order and absurd fixes</text>
+<text x="464" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">(over 100 m) are dropped before</text>
+<text x="464" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">anything sees them.</text>
+<rect x="820" y="190" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="821" y="191" width="338" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="864" cy="230" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="864" cy="230" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(843 209) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></g>
+<text x="898" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">POSITION FILTER</text>
+<text x="844" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Weighted by accuracy: blurry fixes</text>
+<text x="844" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">only nudge, one wild jump is</text>
+<text x="844" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">ignored, a good fix pulls back.</text>
+<rect x="1200" y="190" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-a78bfa)" stroke-width="1.5"/>
+<rect x="1201" y="191" width="338" height="3" rx="1.5" fill="#a78bfa" opacity="0.8"/>
+<circle cx="1244" cy="230" r="20" fill="#a78bfa" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1244" cy="230" r="20" fill="#a78bfa" opacity="0.10" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1223 209) scale(1.75)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11h12v9H6z"/><path d="M8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></g>
+<text x="1278" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">HOLD STILL</text>
+<text x="1224" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Noise around a standing phone never</text>
+<text x="1224" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">drags the dot around. Real steps</text>
+<text x="1224" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">still move it.</text>
+<circle cx="376" cy="214" r="13" fill="#22d3ee"/>
+<text x="376" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">1</text>
+<path d="M400 272.5 L433 272.5" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<circle cx="756" cy="214" r="13" fill="#fbbf24"/>
+<text x="756" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">2</text>
+<path d="M780 272.5 L813 272.5" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<circle cx="1136" cy="214" r="13" fill="#34d399"/>
+<text x="1136" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">3</text>
+<path d="M1160 272.5 L1193 272.5" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<circle cx="1516" cy="214" r="13" fill="#a78bfa"/>
+<text x="1516" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">4</text>
+<path d="M1370 355 L1370 371.5 Q1370 388 1353.5 388 L809 388 Q800 388 800 397 L800 406" fill="none" stroke="#34d399" stroke-width="5.5" opacity="0.22" filter="url(#glow)"/>
+<path d="M1370 355 L1370 371.5 Q1370 388 1353.5 388 L809 388 Q800 388 800 397 L800 406" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-34d399)"/>
+<rect x="690" y="410" width="217.3" height="26" rx="13" fill="#34d399" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.6"/>
+<text x="798.65" y="427.5" fill="#04060a" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.8" opacity="1">ONE FILTERED POSITION</text>
+<rect x="60" y="480" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="481" width="338" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="104" cy="520" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="520" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 499) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></g>
+<text x="138" y="518" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">THE DOT</text>
+<text x="84" y="562" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Drawn on the route when you are</text>
+<text x="84" y="583.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">within 25 m of it, otherwise where</text>
+<text x="84" y="605.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">the GPS puts you.</text>
+<rect x="440" y="480" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="441" y="481" width="338" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="484" cy="520" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="484" cy="520" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(463 499) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 17c5-.5 2-9 8-10.4"/></g>
+<text x="518" y="518" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">THE ROUTE LINE</text>
+<text x="464" y="562" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Always starts at the dot. The part</text>
+<text x="464" y="583.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">already travelled is not drawn.</text>
+<rect x="820" y="480" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="821" y="481" width="338" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="864" cy="520" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="864" cy="520" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(843 499) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></g>
+<text x="898" y="518" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">THE TRACK</text>
+<text x="844" y="562" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Recorded with spacing that grows</text>
+<text x="844" y="583.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">with GPS error, so wander is not</text>
+<text x="844" y="605.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">mistaken for travel.</text>
+<rect x="1200" y="480" width="340" height="165" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="1201" y="481" width="338" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="1244" cy="520" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1244" cy="520" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1223 499) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></g>
+<text x="1278" y="518" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">NAVIGATION DECISIONS</text>
+<text x="1224" y="562" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Off-route, wrong way and arrival</text>
+<text x="1224" y="583.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">only trust fixes of 30 m or better.</text>
+<path d="M800 438 L800 448 Q800 458 790 458 L240 458 Q230 458 230 468 L230 478" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-22d3ee)"/>
+<path d="M800 438 L800 448 Q800 458 790 458 L620 458 Q610 458 610 468 L610 478" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-34d399)"/>
+<path d="M800 438 L800 448 Q800 458 810 458 L980 458 Q990 458 990 468 L990 478" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-fbbf24)"/>
+<path d="M800 438 L800 448 Q800 458 810 458 L1360 458 Q1370 458 1370 468 L1370 478" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-f87171)"/>
+<text x="60" y="690" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">WHEN THE GPS IS POOR, THE SCREEN SAYS SO</text>
+<line x1="556" y1="685" x2="1540" y2="685" stroke="#243044"/>
+<rect x="60" y="706" width="480" height="140" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="61" y="707" width="478" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="104" cy="746" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="746" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 725) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="138" y="744" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">WEAK GPS</text>
+<text x="84" y="788" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Fixes worse than 30 m for about 20 s: an amber strip.</text>
+<text x="84" y="809.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The line and distance keep following; arrival waits for</text>
+<text x="84" y="830.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">a better fix.</text>
+<rect x="560" y="706" width="480" height="140" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="561" y="707" width="478" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="604" cy="746" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="604" cy="746" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(583 725) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></g>
+<text x="638" y="744" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">NO SIGNAL</text>
+<text x="584" y="788" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">No fix for a while: a red badge, and the notification</text>
+<text x="584" y="809.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">says GPS LOST. Guidance resumes when fixes return.</text>
+<rect x="1060" y="706" width="480" height="140" rx="18" fill="url(#glass)" stroke="url(#edge-fb923c)" stroke-width="1.5"/>
+<rect x="1061" y="707" width="478" height="3" rx="1.5" fill="#fb923c" opacity="0.8"/>
+<circle cx="1104" cy="746" r="20" fill="#fb923c" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1104" cy="746" r="20" fill="#fb923c" opacity="0.10" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1083 725) scale(1.75)" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></g>
+<text x="1138" y="744" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">WRONG WAY</text>
+<text x="1084" y="788" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">On the route but moving against it for several fixes: an</text>
+<text x="1084" y="809.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">amber strip. The old route is still right.</text>
+<rect x="60" y="872" width="1480" height="62" rx="16" fill="#34d399" fill-opacity="0.09" stroke="#34d399" stroke-opacity="0.45"/>
+<rect x="60" y="872" width="6" height="62" rx="3" fill="#34d399" filter="url(#glow)"/>
+<text x="88" y="908" fill="#34d399" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="2" opacity="1">KEY IDEA</text>
+<text x="200" y="901" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Bad data is shown as bad data. The app never freezes silently and never claims a certainty it does not have.</text>
+</svg>

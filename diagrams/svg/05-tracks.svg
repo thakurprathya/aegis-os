@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="960" viewBox="0 0 1600 960">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity="0.07"/></pattern>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.075"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.025"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<linearGradient id="edge-22d3ee" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fbbf24" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fbbf24" stop-opacity="0.25"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-34d399" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.85"/><stop offset="0.55" stop-color="#34d399" stop-opacity="0.25"/><stop offset="1" stop-color="#34d399" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-fb923c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fb923c" stop-opacity="0.85"/><stop offset="0.55" stop-color="#fb923c" stop-opacity="0.25"/><stop offset="1" stop-color="#fb923c" stop-opacity="0.5"/></linearGradient><linearGradient id="edge-f87171" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171" stop-opacity="0.85"/><stop offset="0.55" stop-color="#f87171" stop-opacity="0.25"/><stop offset="1" stop-color="#f87171" stop-opacity="0.5"/></linearGradient><marker id="ah-a3b3c9" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a3b3c9"/></marker>
+</defs>
+<rect width="1600" height="960" fill="#04060a"/>
+<rect width="1600" height="960" fill="url(#dots)"/>
+<ellipse cx="180" cy="40" rx="620" ry="300" fill="#fbbf24" opacity="0.10" filter="url(#haze)"/>
+<ellipse cx="1480" cy="920" rx="560" ry="260" fill="#a78bfa" opacity="0.08" filter="url(#haze)"/>
+<rect x="60" y="54" width="6" height="86" rx="3" fill="#fbbf24" filter="url(#glow)"/>
+<text x="86" y="70" fill="#fbbf24" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" font-weight="700" text-anchor="start" letter-spacing="3" opacity="1">AEGIS OS  ·  TRACK RECORDING</text>
+<text x="86" y="118" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">From raw fixes to a track you can trust</text>
+<text x="86" y="150" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">It keeps recording with the screen off, and gets the track back if the app or the phone dies.</text>
+<line x1="60" y1="908" x2="1540" y2="908" stroke="#243044" stroke-width="1"/>
+<text x="60" y="936" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="start" letter-spacing="1" opacity="1">AEGIS OS  ·  offline-first survival hub</text>
+<text x="1540" y="936" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="400" text-anchor="end" letter-spacing="1" opacity="1">05 / 11</text>
+<rect x="60" y="190" width="340" height="180" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="61" y="191" width="338" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="104" cy="230" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="230" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 209) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></g>
+<text x="138" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">GPS SOURCES</text>
+<text x="84" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A native service records with the</text>
+<text x="84" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">screen off, buffering up to 50,000</text>
+<text x="84" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">fixes while the web view sleeps. The</text>
+<text x="84" y="337.25" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">browser is the fallback.</text>
+<rect x="440" y="190" width="340" height="180" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="441" y="191" width="338" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="484" cy="230" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="484" cy="230" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(463 209) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></g>
+<text x="518" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">LIVE FILTER CHAIN</text>
+<text x="464" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Drops stale, inaccurate and</text>
+<text x="464" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">impossible fixes, holds back one-fix</text>
+<text x="464" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">spikes, and ignores wander around a</text>
+<text x="464" y="337.25" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">standing phone.</text>
+<rect x="820" y="190" width="340" height="180" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="821" y="191" width="338" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="864" cy="230" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="864" cy="230" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(843 209) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-6 4 12 2-6h6"/></g>
+<text x="898" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">RECORDED PATH</text>
+<text x="844" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Points plus gap markers, mirrored to</text>
+<text x="844" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">storage every 10 s, so a killed app</text>
+<text x="844" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">gets its track back.</text>
+<rect x="1200" y="190" width="340" height="180" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="1201" y="191" width="338" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="1244" cy="230" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1244" cy="230" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1223 209) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6"/><path d="M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></g>
+<text x="1278" y="228" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">ON SAVE</text>
+<text x="1224" y="272" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Removes leftover spikes, rounds to</text>
+<text x="1224" y="293.75" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">about 10 cm, keeps gap markers</text>
+<text x="1224" y="315.5" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">aligned, one storage key per track.</text>
+<circle cx="376" cy="214" r="13" fill="#22d3ee"/>
+<text x="376" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">1</text>
+<path d="M400 280 L433 280" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<circle cx="756" cy="214" r="13" fill="#fbbf24"/>
+<text x="756" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">2</text>
+<path d="M780 280 L813 280" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<circle cx="1136" cy="214" r="13" fill="#34d399"/>
+<text x="1136" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">3</text>
+<path d="M1160 280 L1193 280" fill="none" stroke="#a3b3c9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"  marker-end="url(#ah-a3b3c9)"/>
+<circle cx="1516" cy="214" r="13" fill="#22d3ee"/>
+<text x="1516" y="218.68" fill="#04060a" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.3" font-weight="800" text-anchor="middle" letter-spacing="0" opacity="1">4</text>
+<text x="60" y="425" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">WHAT A SAVED TRACK IS USED FOR</text>
+<line x1="436" y1="420" x2="1540" y2="420" stroke="#243044"/>
+<rect x="60" y="441" width="355" height="160" rx="18" fill="url(#glass)" stroke="url(#edge-34d399)" stroke-width="1.5"/>
+<rect x="61" y="442" width="353" height="3" rx="1.5" fill="#34d399" opacity="0.8"/>
+<circle cx="104" cy="481" r="20" fill="#34d399" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="481" r="20" fill="#34d399" opacity="0.10" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 460) scale(1.75)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-2.5 6 2.5 6-2.5v14.5L15 20.5 9 18 3 20.5z"/><path d="M9 3.5V18M15 6v14.5"/></g>
+<text x="138" y="479" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">ON THE MAP</text>
+<text x="84" y="523" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">A dashed line, with a brighter dashed</text>
+<text x="84" y="544.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">bridge over each GPS gap (a gap starts</text>
+<text x="84" y="565.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">after 3 minutes without a fix).</text>
+<rect x="435" y="441" width="355" height="160" rx="18" fill="url(#glass)" stroke="url(#edge-fbbf24)" stroke-width="1.5"/>
+<rect x="436" y="442" width="353" height="3" rx="1.5" fill="#fbbf24" opacity="0.8"/>
+<circle cx="479" cy="481" r="20" fill="#fbbf24" opacity="0.14" filter="url(#glow)"/>
+<circle cx="479" cy="481" r="20" fill="#fbbf24" opacity="0.10" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(458 460) scale(1.75)" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8 17c5-.5 2-9 8-10.4"/></g>
+<text x="513" y="479" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">NAVIGATION</text>
+<text x="459" y="523" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Retrace it forward or in reverse.</text>
+<text x="459" y="544.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Hybrid: road to the trail start, then</text>
+<text x="459" y="565.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">the trail.</text>
+<rect x="810" y="441" width="355" height="160" rx="18" fill="url(#glass)" stroke="url(#edge-22d3ee)" stroke-width="1.5"/>
+<rect x="811" y="442" width="353" height="3" rx="1.5" fill="#22d3ee" opacity="0.8"/>
+<circle cx="854" cy="481" r="20" fill="#22d3ee" opacity="0.14" filter="url(#glow)"/>
+<circle cx="854" cy="481" r="20" fill="#22d3ee" opacity="0.10" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(833 460) scale(1.75)" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"/></g>
+<text x="888" y="479" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">SHARING</text>
+<text x="834" y="523" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Aegis package, GPX or KML. Gaps travel</text>
+<text x="834" y="544.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">as separate segments, and duplicates</text>
+<text x="834" y="565.05" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">are skipped on import.</text>
+<rect x="1185" y="441" width="355" height="160" rx="18" fill="url(#glass)" stroke="url(#edge-fb923c)" stroke-width="1.5"/>
+<rect x="1186" y="442" width="353" height="3" rx="1.5" fill="#fb923c" opacity="0.8"/>
+<circle cx="1229" cy="481" r="20" fill="#fb923c" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1229" cy="481" r="20" fill="#fb923c" opacity="0.10" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1208 460) scale(1.75)" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 13.5h6L10 22l8-11.5h-6z"/></g>
+<text x="1263" y="479" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">BATTERY</text>
+<text x="1209" y="523" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Battery saver slows GPS polling. The</text>
+<text x="1209" y="544.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">compass sleeps while the app is hidden.</text>
+<text x="60" y="650" fill="#64748b" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="3" opacity="1">IF SOMETHING GOES WRONG</text>
+<line x1="352" y1="645" x2="1540" y2="645" stroke="#243044"/>
+<rect x="60" y="666" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="61" y="667" width="478" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="104" cy="706" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="104" cy="706" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(83 685) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></g>
+<text x="138" y="704" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">APP KILLED OR PHONE REBOOTS</text>
+<text x="84" y="748" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The mirrored path and the native buffer are recovered,</text>
+<text x="84" y="769.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">and a save prompt appears with the full track.</text>
+<rect x="560" y="666" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="561" y="667" width="478" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="604" cy="706" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="604" cy="706" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(583 685) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></g>
+<text x="638" y="704" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">GPS LOST FOR A WHILE</text>
+<text x="584" y="748" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The hole is marked as a gap, not joined by a straight</text>
+<text x="584" y="769.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">line. Fixes after it continue the same track.</text>
+<rect x="1060" y="666" width="480" height="150" rx="18" fill="url(#glass)" stroke="url(#edge-f87171)" stroke-width="1.5"/>
+<rect x="1061" y="667" width="478" height="3" rx="1.5" fill="#f87171" opacity="0.8"/>
+<circle cx="1104" cy="706" r="20" fill="#f87171" opacity="0.14" filter="url(#glow)"/>
+<circle cx="1104" cy="706" r="20" fill="#f87171" opacity="0.10" stroke="#f87171" stroke-opacity="0.55" stroke-width="1.5"/>
+<g transform="translate(1083 685) scale(1.75)" fill="none" stroke="#f87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.01"/></g>
+<text x="1138" y="704" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" text-anchor="start" letter-spacing="0" opacity="1">STORAGE FULL</text>
+<text x="1084" y="748" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">The track is kept and a purge prompt is offered, with a</text>
+<text x="1084" y="769.025" fill="#a3b3c9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">clear alert that changes may not be saved.</text>
+<rect x="60" y="842" width="1480" height="62" rx="16" fill="#fbbf24" fill-opacity="0.09" stroke="#fbbf24" stroke-opacity="0.45"/>
+<rect x="60" y="842" width="6" height="62" rx="3" fill="#fbbf24" filter="url(#glow)"/>
+<text x="88" y="878" fill="#fbbf24" font-family="'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" font-weight="800" text-anchor="start" letter-spacing="2" opacity="1">KEY IDEA</text>
+<text x="200" y="871" fill="#f1f5f9" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" letter-spacing="0" opacity="1">Limits: 25 saved tracks and 100,000 stored points in total. Covered by more than 40 recording scenarios.</text>
+</svg>
