@@ -2,9 +2,8 @@
 
 **An offline-first navigation, track recorder and safety kit for your phone. It keeps working when your signal doesn't.**
 
-[![Watch the demo](media/poster.jpg)](media/aegis-demo.mp4)
-
-*Demo (2 min 49 s). The trek and the party in the video are simulated: a scripted GPS trip near Manali and simulated friends, driven through the app's own screens.*
+https://github.com/user-attachments/assets/35f25d63-7419-47b8-9c6b-42d7006cd020
+*Demo (2 min 49 s)*
 
 ---
 
